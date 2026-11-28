@@ -14,8 +14,9 @@
 
 ### 🦉 About
 
-Business-AI-Student an der **FHNW** aus der Schweiz.
-Ich baue Agenten, Automationen und Daten-Pipelines und führe nebenbei mein eigenes Streetwear-Label.
+Business AI student at **FHNW**, based in Switzerland 🇨🇭
+I build agents, automations and data pipelines, and on the side I'm shipping stuff online,
+'cause I'm a certified commit boy. 🦉
 
 ---
 
