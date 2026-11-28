@@ -1,0 +1,29 @@
+name: Gold Snake
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # täglich 03:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Snake im OVO-Gold generieren
+        uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#D4AF37&color_dots=#161b22,#3d2f0f,#7a5c16,#b8892a,#f2c14e&color_dot_border=#0d1117
+            dist/snake-light.svg?color_snake=#0B0B0B&color_dots=#ebedf0,#f5e6b8,#e8c96a,#d4af37,#9c7a1c
+
+      - name: Snake committen
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: snake update"
+          file_pattern: dist/*.svg

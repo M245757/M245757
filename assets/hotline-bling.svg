@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 240" width="880" height="240" role="img" aria-label="JOFTRA – Business AI, FHNW, OUT OF REACH">
+  <style>
+    .bg { animation: bling 9s ease-in-out infinite; }
+    @keyframes bling {
+      0%   { fill: #2b0f3a; }
+      20%  { fill: #5b1a6e; }
+      40%  { fill: #1c2f7a; }
+      60%  { fill: #7a1d4f; }
+      80%  { fill: #3a1468; }
+      100% { fill: #2b0f3a; }
+    }
+    .box { fill: none; stroke: #ffffff; stroke-opacity: .08; }
+    .glow { animation: pulse 3s ease-in-out infinite; }
+    @keyframes pulse { 0%,100% { opacity: .25; } 50% { opacity: .55; } }
+    .name {
+      font: 800 80px "Helvetica Neue", Helvetica, Arial, sans-serif;
+      letter-spacing: 18px; fill: #D4AF37;
+      animation: rise 1.4s cubic-bezier(.2,.8,.2,1) both;
+    }
+    .sub {
+      font: 500 17px "Helvetica Neue", Helvetica, Arial, sans-serif;
+      letter-spacing: 6px; fill: #ffffff; opacity: 0;
+      animation: fade 1s ease 1s forwards;
+    }
+    .line { stroke: #D4AF37; stroke-width: 2; stroke-dasharray: 300; stroke-dashoffset: 300;
+      animation: draw 1.2s ease .6s forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fade { to { opacity: .85; } }
+    @keyframes draw { to { stroke-dashoffset: 0; } }
+    @media (prefers-reduced-motion: reduce) {
+      .bg, .glow, .name, .sub, .line { animation: none; }
+      .sub { opacity: .85; } .line { stroke-dashoffset: 0; }
+    }
+  </style>
+
+  <rect class="bg" width="880" height="240" rx="14" fill="#2b0f3a"/>
+
+  <!-- Lichtwürfel-Raster -->
+  <g>
+    <rect class="box" x="40"  y="30" width="150" height="180"/>
+    <rect class="box" x="190" y="30" width="150" height="180"/>
+    <rect class="box" x="540" y="30" width="150" height="180"/>
+    <rect class="box" x="690" y="30" width="150" height="180"/>
+  </g>
+  <ellipse class="glow" cx="440" cy="120" rx="300" ry="90" fill="#ffffff" opacity=".3" style="mix-blend-mode:overlay"/>
+
+  <text class="name" x="449" y="128" text-anchor="middle">JOFTRA</text>
+  <line class="line" x1="290" y1="152" x2="590" y2="152"/>
+  <text class="sub" x="440" y="186" text-anchor="middle">BUSINESS AI · FHNW · OUT OF REACH</text>
+</svg>
