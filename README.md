@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/hotline-bling.svg" alt="JOFTRA – Business AI · FHNW · OUT OF REACH" width="100%" />
+  <img src="assets/hotline-bling.svg" alt="JOFTRA – Business AI student · Switzerland · OUT OF REACH" width="100%" />
 </div>
 
 <div align="center">
