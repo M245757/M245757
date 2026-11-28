@@ -3,7 +3,7 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=D4AF37&center=true&vCenter=true&width=640&lines=Started+from+git+init%2C+now+we're+in+prod;Git's+Plan+%F0%9F%99%8F;Hotline+Ping+%F0%9F%93%9E;Certified+Commit+Boy;Take+Care+(of+your+tests)" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=D4AF37&center=true&vCenter=true&width=640&lines=Hold+On%2C+We're+Going+Prod+%F0%9F%9A%80;In+My+Feelings+About+Legacy+Code;One+Dance+With+The+Compiler;Views+From+The+Terminal;Nice+For+What%3F+Nice+For+Code+Review" alt="Typing SVG" />
 </div>
 
 <div align="center">
