@@ -24,10 +24,10 @@ I build agents, automations and data pipelines, and on the side I'm shipping stu
 
 | #  | Track | feat. |
 |----|-------|-------|
-| 01 | **OUT OF REACH**: Swiss Streetwear | Webflow |
-| 02 | **Business Artificial Intelligence** @ FHNW | Python, ML, RL |
-| 03 | **Hackathons** (Interlude) | MAKEathon, Apertus Basel |
-| 04 | **AI Agents & Automation** | Claude, n8n, Supabase |
+| 01 | **OUT OF REACH**: Swiss streetwear label | Webflow |
+| 02 | **Studying Business AI** @ FHNW | Python, ML, RL |
+| 03 | **Hackathon Season** (Interlude) | MAKEathon, Apertus Basel |
+| 04 | **Agents & Automations** (Bonus Track) | Claude, n8n, Supabase |
 
 ---
 
@@ -35,10 +35,10 @@ I build agents, automations and data pipelines, and on the side I'm shipping stu
 
 | | |
 |:---:|:---|
-| 🙅‍♂️ | Direkt auf `main` pushen |
-| 👉 | Pull Request mit grüner CI |
-| 🙅‍♂️ | „Läuft bei mir lokal“ |
-| 👉 | Läuft auf Vercel |
+| 🙅‍♂️ | Pushing straight to `main` |
+| 👉 | Pull request with green CI |
+| 🙅‍♂️ | "Works on my machine" |
+| 👉 | Works on Vercel |
 
 ---
 
@@ -46,7 +46,7 @@ I build agents, automations and data pipelines, and on the side I'm shipping stu
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="dist/snake-light.svg" />
-    <img alt="Gold Snake frisst den Contribution-Graph" src="dist/snake-dark.svg" />
+    <img alt="Gold snake eating the contribution graph" src="dist/snake-dark.svg" />
   </picture>
 </div>
 
