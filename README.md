@@ -6,17 +6,14 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=D4AF37&center=true&vCenter=true&width=640&lines=Hold+On%2C+We're+Going+Prod+%F0%9F%9A%80;In+My+Feelings+About+Legacy+Code;One+Dance+With+The+Compiler;Views+From+The+Terminal;Nice+For+What%3F+Nice+For+Code+Review" alt="Typing SVG" />
 </div>
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=M245757&label=VIEWS&color=D4AF37&style=flat-square" alt="Views" />
-</div>
-
 ---
 
 ### 🦉 About
 
 Business AI student at **FHNW**, based in Switzerland 🇨🇭
+
 I build agents, automations and data pipelines, and on the side I'm shipping stuff online,
-'cause I'm a certified commit boy. 🦉
+'cause I'm a certified commit boy.
 
 ---
 
@@ -33,12 +30,12 @@ I build agents, automations and data pipelines, and on the side I'm shipping stu
 
 ### 🙅‍♂️ / 👉
 
-| | |
-|:---:|:---|
-| 🙅‍♂️ | Pushing straight to `main` |
-| 👉 | Pull request with green CI |
-| 🙅‍♂️ | "Works on my machine" |
-| 👉 | Works on Vercel |
+<table>
+  <tr><td align="center">🙅‍♂️</td><td>Pushing straight to <code>main</code></td></tr>
+  <tr><td align="center">👉</td><td>Pull request with green CI</td></tr>
+  <tr><td align="center">🙅‍♂️</td><td>"Works on my machine"</td></tr>
+  <tr><td align="center">👉</td><td>Works on Vercel</td></tr>
+</table>
 
 ---
 
