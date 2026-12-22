@@ -2,7 +2,7 @@ name: Gold Snake
 
 on:
   schedule:
-    - cron: "0 3 * * *" # täglich 03:00 UTC
+    - cron: "0 3 * * *" # täglich, GitHub startet oft Stunden später
   workflow_dispatch:
 
 permissions:
@@ -12,8 +12,6 @@ jobs:
   snake:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-
       - name: Snake im OVO-Gold generieren
         uses: Platane/snk@v3
         with:
@@ -22,8 +20,18 @@ jobs:
             dist/snake-dark.svg?color_snake=#D4AF37&color_dots=#161b22,#3d2f0f,#7a5c16,#b8892a,#f2c14e&color_dot_border=#0d1117
             dist/snake-light.svg?color_snake=#0B0B0B&color_dots=#ebedf0,#f5e6b8,#e8c96a,#d4af37,#9c7a1c
 
-      - name: Snake committen
-        uses: stefanzweifel/git-auto-commit-action@v5
-        with:
-          commit_message: "chore: snake update"
-          file_pattern: dist/*.svg
+      # Eigener Branch mit genau einem Commit vom Bot:
+      # zählt nicht als Contribution und bläht den Verlauf nicht auf.
+      - name: Snake auf Branch output veröffentlichen
+        run: |
+          out="$(mktemp -d)"
+          cp dist/snake-dark.svg dist/snake-light.svg "$out"
+          cd "$out"
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add snake-dark.svg snake-light.svg
+          git commit -q -m "chore: snake update"
+          git push --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

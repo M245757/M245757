@@ -44,9 +44,9 @@ I build agents, automations and data pipelines, and on the side I'm shipping stu
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="dist/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="dist/snake-light.svg" />
-    <img alt="Gold snake eating the contribution graph" src="dist/snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/M245757/M245757/output/snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/M245757/M245757/output/snake-light.svg" />
+    <img alt="Gold snake eating the contribution graph" src="https://raw.githubusercontent.com/M245757/M245757/output/snake-dark.svg" />
   </picture>
 </div>
 
